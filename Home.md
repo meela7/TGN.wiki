@@ -25,5 +25,5 @@ TGN은 이익추구 목적이 아닌 나무와 식물에 대한 순수한 관심
 
 **Data Portal**: 
 
-**Facebook**: https://www.facebook.com/TerraGreenNetwork/
-              https://www.facebook.com/TGNKKU/
+**Facebook**: (jp)https://www.facebook.com/TerraGreenNetwork/ 
+              (kr)https://www.facebook.com/TGNKKU/ 

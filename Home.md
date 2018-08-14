@@ -21,9 +21,8 @@ TGN이 자생할 수 있는 환경을 만드는 것이 첫 번째 목표입니�
 무엇보다도 참여하는 사람들이 즐겁고 재미있게 참여하면 좋겠습니다. 
 TGN은 이익추구 목적이 아닌 나무와 식물에 대한 순수한 관심과 애정을 바탕으로 천천히 가더라도 꿋꿋이 걸어나갔으면 하는 바람입니다.
 
-**Homepace**: http://terragreennetwork.net/
+**Home page**: http://terragreennetwork.net/
 
 **Data Portal**: 
 
-**Facebook**: (jp)https://www.facebook.com/TerraGreenNetwork/ 
-              (kr)https://www.facebook.com/TGNKKU/ 
+**Facebook**: (jp)https://www.facebook.com/TerraGreenNetwork/ (kr)https://www.facebook.com/TGNKKU/ 
